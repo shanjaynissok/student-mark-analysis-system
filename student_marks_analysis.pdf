@@ -1,0 +1,132 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 2 /Kids [5 0 R 7 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 2684 >>
+stream
+BT /F2 17 Tf 36 752 Td (Student Marks Analysis - C Program) Tj ET
+0.75 G 36 738 m 576 738 l S 0 g
+BT /F1 9.5 Tf 36 718.0 Td (#include <stdio.h>) Tj ET
+BT /F1 9.5 Tf 36 704.5 Td () Tj ET
+BT /F1 9.5 Tf 36 691.0 Td (#define MAX 100) Tj ET
+BT /F1 9.5 Tf 36 677.5 Td () Tj ET
+BT /F1 9.5 Tf 36 664.0 Td (int main\(\)) Tj ET
+BT /F1 9.5 Tf 36 650.5 Td ({) Tj ET
+BT /F1 9.5 Tf 36 637.0 Td (    int marks[MAX];) Tj ET
+BT /F1 9.5 Tf 36 623.5 Td (    int n, i;) Tj ET
+BT /F1 9.5 Tf 36 610.0 Td (    int total = 0;) Tj ET
+BT /F1 9.5 Tf 36 596.5 Td (    int highest, lowest;) Tj ET
+BT /F1 9.5 Tf 36 583.0 Td (    int pass = 0, fail = 0;) Tj ET
+BT /F1 9.5 Tf 36 569.5 Td (    float average;) Tj ET
+BT /F1 9.5 Tf 36 556.0 Td () Tj ET
+BT /F1 9.5 Tf 36 542.5 Td (    printf\("Enter the number of students: "\);) Tj ET
+BT /F1 9.5 Tf 36 529.0 Td (    scanf\("%d", &n\);) Tj ET
+BT /F1 9.5 Tf 36 515.5 Td () Tj ET
+BT /F1 9.5 Tf 36 502.0 Td (    if \(n <= 0 || n > MAX\)) Tj ET
+BT /F1 9.5 Tf 36 488.5 Td (    {) Tj ET
+BT /F1 9.5 Tf 36 475.0 Td (        printf\("Invalid number of students!\\n"\);) Tj ET
+BT /F1 9.5 Tf 36 461.5 Td (        return 0;) Tj ET
+BT /F1 9.5 Tf 36 448.0 Td (    }) Tj ET
+BT /F1 9.5 Tf 36 434.5 Td (    printf\("\\nEnter the marks of students:\\n"\);) Tj ET
+BT /F1 9.5 Tf 36 421.0 Td () Tj ET
+BT /F1 9.5 Tf 36 407.5 Td (    for \(i = 0; i < n; i++\)) Tj ET
+BT /F1 9.5 Tf 36 394.0 Td (    {) Tj ET
+BT /F1 9.5 Tf 36 380.5 Td (        printf\("Student %d: ", i + 1\);) Tj ET
+BT /F1 9.5 Tf 36 367.0 Td (        scanf\("%d", &marks[i]\);) Tj ET
+BT /F1 9.5 Tf 36 353.5 Td () Tj ET
+BT /F1 9.5 Tf 36 340.0 Td (        if \(marks[i] < 0 || marks[i] > 100\)) Tj ET
+BT /F1 9.5 Tf 36 326.5 Td (        {) Tj ET
+BT /F1 9.5 Tf 36 313.0 Td (            printf\("Invalid mark! Enter marks between 0 and 100.\\n"\);) Tj ET
+BT /F1 9.5 Tf 36 299.5 Td (            i--;) Tj ET
+BT /F1 9.5 Tf 36 286.0 Td (            continue;) Tj ET
+BT /F1 9.5 Tf 36 272.5 Td (        }) Tj ET
+BT /F1 9.5 Tf 36 259.0 Td () Tj ET
+BT /F1 9.5 Tf 36 245.5 Td (        total = total + marks[i];) Tj ET
+BT /F1 9.5 Tf 36 232.0 Td () Tj ET
+BT /F1 9.5 Tf 36 218.5 Td (        if \(marks[i] >= 40\)) Tj ET
+BT /F1 9.5 Tf 36 205.0 Td (        {) Tj ET
+BT /F1 9.5 Tf 36 191.5 Td (            pass++;) Tj ET
+BT /F1 9.5 Tf 36 178.0 Td (        }) Tj ET
+BT /F1 9.5 Tf 36 164.5 Td (        else) Tj ET
+BT /F1 9.5 Tf 36 151.0 Td (        {) Tj ET
+BT /F1 9.5 Tf 36 137.5 Td (            fail++;) Tj ET
+BT /F1 9.5 Tf 36 124.0 Td (        }) Tj ET
+BT /F1 9.5 Tf 36 110.5 Td (    }) Tj ET
+BT /F1 9.5 Tf 36 97.0 Td (    highest = marks[0];) Tj ET
+BT /F1 9.5 Tf 36 83.5 Td (    lowest = marks[0];) Tj ET
+BT /F2 9 Tf 36 35 Td (Page 1 of 2) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 2089 >>
+stream
+BT /F2 17 Tf 36 752 Td (Student Marks Analysis - C Program) Tj ET
+0.75 G 36 738 m 576 738 l S 0 g
+BT /F1 9.5 Tf 36 718.0 Td () Tj ET
+BT /F1 9.5 Tf 36 704.5 Td (    for \(i = 1; i < n; i++\)) Tj ET
+BT /F1 9.5 Tf 36 691.0 Td (    {) Tj ET
+BT /F1 9.5 Tf 36 677.5 Td (        if \(marks[i] > highest\)) Tj ET
+BT /F1 9.5 Tf 36 664.0 Td (        {) Tj ET
+BT /F1 9.5 Tf 36 650.5 Td (            highest = marks[i];) Tj ET
+BT /F1 9.5 Tf 36 637.0 Td (        }) Tj ET
+BT /F1 9.5 Tf 36 623.5 Td () Tj ET
+BT /F1 9.5 Tf 36 610.0 Td (        if \(marks[i] < lowest\)) Tj ET
+BT /F1 9.5 Tf 36 596.5 Td (        {) Tj ET
+BT /F1 9.5 Tf 36 583.0 Td (            lowest = marks[i];) Tj ET
+BT /F1 9.5 Tf 36 569.5 Td (        }) Tj ET
+BT /F1 9.5 Tf 36 556.0 Td (    }) Tj ET
+BT /F1 9.5 Tf 36 542.5 Td (    average = \(float\)total / n;) Tj ET
+BT /F1 9.5 Tf 36 529.0 Td (    printf\("\\n===== STUDENT MARKS ANALYSIS =====\\n"\);) Tj ET
+BT /F1 9.5 Tf 36 515.5 Td () Tj ET
+BT /F1 9.5 Tf 36 502.0 Td (    printf\("\\nStudent Marks:\\n"\);) Tj ET
+BT /F1 9.5 Tf 36 488.5 Td () Tj ET
+BT /F1 9.5 Tf 36 475.0 Td (    for \(i = 0; i < n; i++\)) Tj ET
+BT /F1 9.5 Tf 36 461.5 Td (    {) Tj ET
+BT /F1 9.5 Tf 36 448.0 Td (        printf\("Student %d : %d\\n", i + 1, marks[i]\);) Tj ET
+BT /F1 9.5 Tf 36 434.5 Td (    }) Tj ET
+BT /F1 9.5 Tf 36 421.0 Td (    printf\("\\nTotal Marks       : %d\\n", total\);) Tj ET
+BT /F1 9.5 Tf 36 407.5 Td (    printf\("Average Marks     : %.2f\\n", average\);) Tj ET
+BT /F1 9.5 Tf 36 394.0 Td (    printf\("Highest Marks     : %d\\n", highest\);) Tj ET
+BT /F1 9.5 Tf 36 380.5 Td (    printf\("Lowest Marks      : %d\\n", lowest\);) Tj ET
+BT /F1 9.5 Tf 36 367.0 Td (    printf\("Number of Passed  : %d\\n", pass\);) Tj ET
+BT /F1 9.5 Tf 36 353.5 Td (    printf\("Number of Failed  : %d\\n", fail\);) Tj ET
+BT /F1 9.5 Tf 36 340.0 Td () Tj ET
+BT /F1 9.5 Tf 36 326.5 Td (    printf\("\\n==================================\\n"\);) Tj ET
+BT /F1 9.5 Tf 36 313.0 Td () Tj ET
+BT /F1 9.5 Tf 36 299.5 Td (    return 0;) Tj ET
+BT /F1 9.5 Tf 36 286.0 Td (}) Tj ET
+BT /F2 9 Tf 36 35 Td (Page 2 of 2) Tj ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000189 00000 n 
+0000000264 00000 n 
+0000000400 00000 n 
+0000003136 00000 n 
+0000003272 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+5413
+%%EOF
